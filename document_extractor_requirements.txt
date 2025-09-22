@@ -1,0 +1,18 @@
+# Document Extractor Dependencies
+# Core dependencies for PDF and Excel document extraction
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.0
+tabula-py==2.8.2
+
+# Excel Processing
+pandas==2.1.4
+openpyxl==3.1.2
+msoffcrypto-tool==5.0.1
+
+# Java dependency for tabula-py (install separately)
+# Install Java JRE/JDK 8+ for tabula-py PDF table extraction
+
+# Optional: For improved performance
+# xlrd==2.0.1  # Legacy Excel support (.xls files)
